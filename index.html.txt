@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KK Sarees - Ajay Agarwal | Johri Bazar Dara Market Jaipur</title>
+    <meta name="description" content="KK Sarees Johri Bazar Dara Market Jaipur. Ajay Agarwal's premium Banarasi, Kanjeevaram, Chanderi sarees. Free delivery India. COD. Shop online now!">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Segoe UI',sans-serif;background:#ffe4e1;color:#333;}
+        .header{background:#8b4513;color:white;padding:20px;text-align:center;}
+        .hero{background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('saree1.jpg');background-size:cover;height:400px;display:flex;align-items:center;justify-content:center;color:white;text-align:center;}
+        .container{max-width:1200px;margin:0 auto;padding:20px;}
+        .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+        .product{background:white;border-radius:15px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,0.1);transition:transform 0.3s;}
+        .product:hover{transform:translateY(-10px);}
+        .product img{width:100%;height:300px;object-fit:cover;}
+        .product-info{padding:20px;}
+        .price{font-size:24px;color:#8b4513;font-weight:bold;}
+        .btn{background:#ff69b4;color:white;padding:12px 30px;border:none;border-radius:25px;cursor:pointer;font-size:16px;transition:background 0.3s;}
+        .btn:hover{background:#ff1493;}
+        .whatsapp{float:right;background:#25D366;color:white;padding:10px 20px;border-radius:25px;text-decoration:none;}
+        footer{background:#8b4513;color:white;text-align:center;padding:20px;}
+        @media(max-width:768px){.products{grid-template-columns:1fr;}}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>🧕 KK SAREES</h1>
+        <p><strong>Ajay Agarwal | Johri Bazar Dara Market, Jaipur</strong></p>
+        <a href="https://wa.me/918955565554?text=Hi%20Ajay%20ji,%20KK%20Sarees" class="whatsapp" target="_blank">📱 ORDER: 8955565554</a>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h2>Johri Bazar's Best Sarees</h2>
+            <p>Banarasi | Kanjeevaram | Chanderi | Georgette</p>
+            <button class="btn" onclick="document.getElementById('products').scrollIntoView()">SHOP NOW</button>
+        </div>
+    </section>
+
+    <section class="container" id="products">
+        <h2 style="text-align:center;margin:40px 0;color:#8b4513;">🔥 FRESH COLLECTION</h2>
+        <div class="products">
+            <div class="product">
+                <img src="saree1.jpg" alt="Banarasi Saree">
+                <div class="product-info">
+                    <h3>Banarasi Silk</h3>
+                    <p>Wedding Special | Heavy Zari</p>
+                    <div class="price">₹8,999</div>
+                    <button class="btn" onclick="order('Banarasi Silk ₹8999')">BUY NOW</button>
+                </div>
+            </div>
+            
+            <div class="product">
+                <img src="saree2.jpg" alt="Kanjeevaram Saree">
+                <div class="product-info">
+                    <h3>Kanjeevaram Silk</h3>
+                    <p>Temple Wear | Pure Silk</p>
+                    <div class="price">₹12,500</div>
+                    <button class="btn" onclick="order('Kanjeevaram ₹12500')">BUY NOW</button>
+                </div>
+            </div>
+            
+            <div class="product">
+                <img src="saree3.jpg" alt="Chanderi Saree">
+                <div class="product-info">
+                    <h3>Chanderi Saree</h3>
+                    <p>Daily Wear | Lightweight</p>
+                    <div class="price">₹3,499</div>
+                    <button class="btn" onclick="order('Chanderi ₹3499')">BUY NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h3>KK Sarees - Ajay Agarwal</h3>
+            <p><strong>Johri Bazar Dara Market, Jaipur</strong><br>📱 8955565554 | Free Shipping India | COD Available</p>
+        </div>
+    </footer>
+
+    <script>
+        function order(item) {
+            window.open(`https://wa.me/918955565554?text=Hi%20Ajay%20ji,%20I%20want%20${item}%20-%20KK%20Sarees%20Johri%20Bazar%20Dara%20Market%20Jaipur`);
+        }
+    </script>
+</body>
+</html>
